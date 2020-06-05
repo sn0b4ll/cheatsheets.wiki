@@ -8,3 +8,4 @@
   - Windows
     - [Logs](Logs)
     - [Kernel](Windows-Kernel)
+    - [Registry](Registry)
