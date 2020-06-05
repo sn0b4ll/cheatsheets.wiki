@@ -1,7 +1,7 @@
 # Metadata
 Project: https://github.com/google/rekall
 
-**Rekall is considered "dead" by author! See [here](https://github.com/google/rekall/issues/518#issuecomment-570610707).**
+**Rekall is considered "dead" by author! See [here](https://github.com/google/rekall/issues/518#issuecomment-570610707).** Therefore it might not work with current memory images, but should work finde with older ones.
 
 # Usage
 ## Cache and Config
