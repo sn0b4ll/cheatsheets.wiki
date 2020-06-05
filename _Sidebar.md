@@ -7,3 +7,4 @@
     - [log2timeline](log2timeline)
   - Windows
     - [Logs](Logs)
+    - [Kernel](kernel)
