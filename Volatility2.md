@@ -12,6 +12,9 @@ Use `--plugins`-Switch. This _has_ to be the first param to vol!
 ## Find the right profile
 imageinfo
 
+## Convert images
+imagecopy
+
 # Usefull Plugins
 
 ## Processes
