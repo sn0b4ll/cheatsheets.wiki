@@ -10,3 +10,11 @@
     - [Logs](Logs)
     - [Kernel](Windows-Kernel)
     - [Registry](Registry)
+  - Document Analysis
+    - PDF
+    - Office
+* Reversing
+  - Scripts
+    - js
+    - vba/vbs
+  - Binaries
