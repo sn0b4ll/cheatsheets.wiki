@@ -1,5 +1,8 @@
-# Basic Usage
+# Metadata
+Project: https://github.com/google/rekall
+**Rekall is considered "dead" by author! See [here](https://github.com/google/rekall/issues/518#issuecomment-570610707).**
 
+# Usage
 ## Cache and Config
 Config is in `.rekallrc`. A cache can be defined there, so rekall does not rerun thinks it already did in the past.
 
