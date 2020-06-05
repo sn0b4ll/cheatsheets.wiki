@@ -7,6 +7,7 @@
       - [bulk_extractor](bulk_extractor)
       - [log2timeline](log2timeline)
       - [page_brute](page_brute)
+      - [WinDBG](WinDBG)
     - Document Analysis
       - PDF
       - Office
