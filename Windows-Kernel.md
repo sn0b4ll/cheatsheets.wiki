@@ -1,6 +1,3 @@
-# pools and pool_tracker in rekall 
-TODO How to get this in vol
-
 Get an overview of pools and pooltags.
 
 | Pool-Tag  | Desc |
@@ -17,3 +14,7 @@ Get an overview of pools and pooltags.
 | TcpE | TCP-Connection (TCP_ENDPOINT) |
 
 More in pooltag.txt in WDK. or https://docs.microsoft.com/en-us/archive/blogs/yongrhee/pool-tag-list
+
+Data can be pulled by pools and pool_tracker in rekall.
+TODO How to get this in vol.
+
