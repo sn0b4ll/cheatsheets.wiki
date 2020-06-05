@@ -1,1 +1,1 @@
-Welcome to the cheatsheets wiki!
+Sadly Github-Wiki (Gollum) doesn't support Sub-Pages - please see the sidebar for navigation :)
