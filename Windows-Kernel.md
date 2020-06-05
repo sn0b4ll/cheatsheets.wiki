@@ -1,3 +1,12 @@
+# Structures
+| Struc  | Desc |
+| ------------- | ------------- |
+| \_KDDEBUGGER_DATA64 | KDBR-Structure, can be used for example to determine windows version |
+| \_LIST_ENTRY | Structure for an simple List-Entry |
+| \_EPROCESS | Structure of the EPROCESS-Block, can be used against an process-addr |
+| \_LDR_DATA_TABLE_ENTRY | Module-Entry from the LDR-Table. Can be used against modules as seen by modules() |
+
+# Pool
 Get an overview of pools and pooltags.
 
 | Pool-Tag  | Desc |
