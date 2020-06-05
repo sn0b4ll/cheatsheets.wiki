@@ -64,7 +64,9 @@ to list all loaded modules from the LDRT (LoadeR Data Table?) and
 `vol.py -f <image> --profile=<profile> moddump -b <base_addr> -D <out_dir>`
 
 to dump it.
-
+## Services
+### svcscan
+Reports back services from the image incl. Service State.
 
 ## Network
 ### ndispktscan
