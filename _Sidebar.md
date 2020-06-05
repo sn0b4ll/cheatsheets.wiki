@@ -1,4 +1,6 @@
 * Offensive
 * DFIR
-  - [Volatility2](Volatility2)
-  - [rekall](rekall)
+  - Memory
+    - [Volatility2](Volatility2)
+    - [rekall](rekall)
+  - Logs
