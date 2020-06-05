@@ -7,13 +7,14 @@
       - [bulk_extractor](bulk_extractor)
       - [log2timeline](log2timeline)
       - [page_brute](page_brute)
-    - Windows
-      - [Logs](Logs)
-      - [Kernel](Windows-Kernel)
-      - [Registry](Registry)
     - Document Analysis
       - PDF
       - Office
+  - Knowledge
+        - Windows
+        - [Logs](Logs)
+        - [Kernel](Windows-Kernel)
+        - [Registry](Registry)
   - Playbooks
     - TODO
 * Reversing
