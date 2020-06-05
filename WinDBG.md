@@ -22,4 +22,4 @@
 | `!peb [<addr>]` | Show peb of current context or from addr if given. |
 | `!vad [<addr>] [1]` | Show the vads for current or other process if addr is given. The 1 at the end can be used to make the command verbose. |
 | `!address -map` | Show address/pool-ranges. |
-| `.writemem <destination> <start> <end> | Writes a portion of the ram to disk.|
+| `.writemem <destination> <start> <end>` | Writes a portion of the ram to disk.|
