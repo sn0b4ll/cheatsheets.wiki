@@ -83,13 +83,14 @@ Works on Vista and later. Use `-V` if you want to get the virtual addresses.
 ## registry
 
 ### hivescan
+Get hive offsets
 
 ### printkey
 `vol.py -f <image> --profile=<profile> printkey -K "<searchterm>"`
 
 where searchterm should be something like "Microsoft\Windows NT\CurrentVersion" ans should not include the hive name.
 
-## Evil Drivers
+## Drivers
 
 ### devicetree
 Might show evil drivers if they register as/ listen to devices.
@@ -107,6 +108,11 @@ Might show evil drivers if they register as/ listen to devices.
 ### filescan and dumpfiles
 Scan for files in memory and use `[...] dumpfiles -Q <physical_addr> -n -D <out_dir>` to dump it.
 
+### hashdump
+Dump the windows paswort hashes.
+
+### cachedump
+Dump cached domain credentials.
 
 ### strings
 ### mutantscan
