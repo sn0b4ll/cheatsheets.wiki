@@ -5,6 +5,7 @@
     - [rekall](rekall)
     - [bulk_extractor](bulk_extractor)
     - [log2timeline](log2timeline)
+    - [page_brute](page_brute)
   - Windows
     - [Logs](Logs)
     - [Kernel](Windows-Kernel)
