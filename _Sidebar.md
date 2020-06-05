@@ -5,4 +5,5 @@
     - [rekall](rekall)
     - [bulk_extractor](bulk_extractor)
     - [log2timeline](log2timeline)
-  - Logs
+  - Windows
+    - [Logs](Logs)
