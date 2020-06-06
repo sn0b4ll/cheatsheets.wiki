@@ -111,6 +111,10 @@ Dump cached domain credentials.
 ### mutantscan
 ### thrdscan
 ### mbrparser
+### shutdowntime
+### systeminfo
+### envars
+### autitpol
 ### atoms
 Very rarely one can find atoms from atom-bombing code-injection still in the memory.
 
