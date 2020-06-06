@@ -81,14 +81,7 @@ Vista+, carves for network packages, can save as pcap. Takes longer then bulk_ex
 Works on Vista and later. Use `-V` if you want to get the virtual addresses.
 
 ## registry
-
-### hivescan
-Get hive offsets
-
-### printkey
-`vol.py -f <image> --profile=<profile> printkey -K "<searchterm>"`
-
-where searchterm should be something like "Microsoft\Windows NT\CurrentVersion" ans should not include the hive name.
+Please see specific [subpage](Vol2-Registry-Plugins).
 
 ## Drivers
 
