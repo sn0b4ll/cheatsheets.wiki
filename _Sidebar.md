@@ -5,6 +5,7 @@
       - [Vol2](Volatility2)
         - [Registry](Vol2_Registry_Plugins)
         - [Browser](Vol2_Browser_Plugins)
+        - [Filesystem](Vol2_Filesystem_Plugins)
       - [rekall](rekall)
       - [bulk_extractor](bulk_extractor)
       - [log2timeline](log2timeline)
