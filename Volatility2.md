@@ -115,6 +115,14 @@ Dump cached domain credentials.
 ### systeminfo
 ### envars
 ### autitpol
+### shimcachemem
+`vol.py -f <image> --profile=<profile> shimcachemem`
+
+shimcachemem pulls from MEMORY, while the normal shimcache-plugin is file-based and would need a restart before detecting files.
+
+### prefetchparser
+`vol.py -f <image> --profile=<profile> prefetchparser`
+
 ### atoms
 Very rarely one can find atoms from atom-bombing code-injection still in the memory.
 
