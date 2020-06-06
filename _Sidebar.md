@@ -2,8 +2,8 @@
 * DFIR
   - Tools
     - Memory
-      - [Volatility2](Volatility2)
-        - [Vol2-Registry-Plugins](Vol2-Registry-Plugins)
+      - [Vol2](Volatility2)
+        - [Registry](Vol2-Registry-Plugins)
       - [rekall](rekall)
       - [bulk_extractor](bulk_extractor)
       - [log2timeline](log2timeline)
