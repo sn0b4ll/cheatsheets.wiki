@@ -115,6 +115,22 @@ Dump cached domain credentials.
 ### systeminfo
 ### envars
 ### autitpol
+shellbags
+### clipboard
+`vol.py -f <image> --profile=<profile> clipboard -v`
+
+TODO: Update for Win10
+
+### wndscan
+Gives user statistics (like is it interactive?).
+
+`vol.py -f <image> --profile=<profile> wndscan`
+
+### screenshot
+Abstract screenshot from GDI.
+
+`vol.py -f <image> --profile=<profile> screenshot -D <dump_dir>`
+
 ### shimcachemem
 `vol.py -f <image> --profile=<profile> shimcachemem`
 
