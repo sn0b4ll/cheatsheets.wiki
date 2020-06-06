@@ -12,6 +12,7 @@
     - Document Analysis
       - PDF
       - Office
+    - [Windows-Registry](Tools_Windows_Registry)
   - Knowledge
       - Windows
         - [Logs](Logs)
