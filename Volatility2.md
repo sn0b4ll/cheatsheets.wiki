@@ -114,6 +114,12 @@ Dump cached domain credentials.
 ### shutdowntime
 ### systeminfo
 ### envars
+### memmap
+### memdump
+### dumpwmem
+Dump only heap-memory (including most of the user activity).
+
+### impscan
 ### autitpol
 shellbags
 ### clipboard
