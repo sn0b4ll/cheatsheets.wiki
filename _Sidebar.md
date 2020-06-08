@@ -3,6 +3,7 @@
   - Tools
     - Memory
       - [Vol2](Volatility2)
+        - [Volshell](Vol2_Volshell)
         - [Registry](Vol2_Registry_Plugins)
         - [Browser](Vol2_Browser_Plugins)
         - [Filesystem](Vol2_Filesystem_Plugins)
