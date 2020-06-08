@@ -3,4 +3,4 @@
 
 
 ## Rouge Processes
-![](https://raw.githubusercontent.com/sn0b4ll/cheatsheets/master/flowcharts/dfir/find_rogue_process.svg)
+![Find rouge processes](https://raw.githubusercontent.com/sn0b4ll/cheatsheets/master/flowcharts/dfir/find_rogue_process.svg)
