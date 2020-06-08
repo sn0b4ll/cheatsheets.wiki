@@ -94,6 +94,18 @@ Might show evil drivers if they register as/ listen to devices.
 
 ### Unloadedmodules
 
+## Hooking / Memory-Injection / Rootkits
+### malfind
+`vol.py -f <image> --profile=<profile> malfind [-p <pid>]`
+
+Scrap for execute/rw-pages with code. [Doc](https://github.com/volatilityfoundation/volatility/wiki/Command-Reference-Mal#malfind).
+
+
+### apihooks
+`vol.py -f <image> --profile=<profile> apihooks [-p <pid>]`
+
+Lookt at the IAT and EAT of processes and if all thinks there point at "valid" locations. Takes long, consider using quick-mode. See [Doc](https://github.com/volatilityfoundation/volatility/wiki/Command-Reference-Mal#apihooks).
+
 ## Other
 
 ### cmdscan
