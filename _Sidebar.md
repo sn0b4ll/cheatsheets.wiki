@@ -11,6 +11,7 @@
       - [log2timeline](log2timeline)
       - [page_brute](page_brute)
       - [WinDBG](WinDBG)
+      - [Acquisition Tools](Acquisition_Tools)
     - Document Analysis
       - PDF
       - Office
