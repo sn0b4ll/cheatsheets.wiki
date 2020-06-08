@@ -126,6 +126,11 @@ Dump cached domain credentials.
 ### shutdowntime
 ### systeminfo
 ### envars
+### callbacks
+`vol.py -f <image> --profile=<profile> callbacks [-V]`
+
+Scans for kernel callbacks. `-V` does only show active callbacks in virtual memory.
+
 ### memmap
 ### memdump
 ### dumpwmem
