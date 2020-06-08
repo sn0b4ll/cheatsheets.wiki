@@ -1,0 +1,6 @@
+# Basic Methodology
+![Basic Methodology](https://raw.githubusercontent.com/sn0b4ll/cheatsheets/master/flowcharts/dfir/memory_basic_methodology.svg)
+
+
+## Rouge Processes
+![](https://github.com/sn0b4ll/cheatsheets/blob/master/flowcharts/dfir/find_rogue_process.svg)
