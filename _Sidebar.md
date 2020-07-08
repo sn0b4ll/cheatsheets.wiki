@@ -1,4 +1,5 @@
 * Offensive
+  - [Attacking AD](Attacking AD)
 * DFIR
   - Tools
     - Memory
