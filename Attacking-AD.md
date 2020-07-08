@@ -10,6 +10,7 @@ Afterwards crack with john or oclhashcat
 `psexec.py -hashes <hash> <user>@<target-host>`
 
 # Bruteforcing
+https://digi.ninja/projects/cewl.php
 User + Passwörter auf seite sammeln und dann mit MSFConsole --> scanner/smb/smb_login
 
 # SMB
